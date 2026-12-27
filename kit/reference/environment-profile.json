@@ -1,0 +1,19 @@
+{
+  "machine": "[Desktop]",
+  "user_profile": "%USERPROFILE%",
+  "codex_home": "%USERPROFILE%/.codex",
+  "business_root": "[Business Root]",
+  "personal_root": "[Personal Root]",
+  "task_directory": "%USERPROFILE%/.codex/task-directory",
+  "integration_evidence": "[Local Evidence Folder]",
+  "credential_transfer": false,
+  "automatic_sync_authorized": false,
+  "production_automation_owner": "[Documented Owner]",
+  "vpn": "[Host VPN Status]",
+  "playwright_cli": {
+    "launcher": "[Local Launcher Path]",
+    "version": "[Installed Version]",
+    "node_version": "[Installed Node Version]",
+    "browser_launched": false
+  }
+}

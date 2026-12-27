@@ -1,0 +1,16 @@
+# Optional tools for Codex and Claude Code
+
+Only configure tools the user requests. Check what is installed first. The guide uses Python and Markdown for its local pages. No other tool below is needed for continuity. The ChatGPT Chrome extension and Codex integration examples are specific to Codex. In Claude Code use only supported equivalents available to the user. Ask before adding integrations, changing access or installing software.
+
+| Piece | What to check when requested |
+| --- | --- |
+| Chrome | Check that the official ChatGPT extension is installed in the user's existing Chrome profile. Desktop setup can offer the extension. If it is missing, use Settings → Computer use → Google Chrome → Install or the [official Chrome Web Store listing](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg). Verify the connected provider is the extension and read a harmless tab. |
+| Playwright | Check the receiving host's Node runtime and choose the supported Playwright CLI or the project's already installed Playwright. Follow the [Playwright CLI install instructions](https://playwright.dev/agent-cli/installation) and verify the version and one benign repeatable test. If the user wants [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp), register the approved separate server and check a harmless call. |
+| RTK | Use the [RTK Windows install guide](https://github.com/rtk-ai/rtk/blob/develop/docs/guide/getting-started/installation.md). Verify the resolved executable and compare output against one original read-only command. Keep exact output for decisions and acceptance. |
+| Headroom | Use the [Headroom MCP instructions](https://github.com/headroomlabs-ai/headroom/blob/main/docs/content/docs/mcp.mdx) for the tool integration. Confirm the installed MCP answers and can return original evidence for a bounded sample. If native Windows installation is unsupported or blocked, record it and continue. |
+| Ponytail | Use the reviewed [Ponytail skill/plugin source](https://github.com/DietrichGebert/ponytail). Confirm the skill is discoverable and leave automatic modes or hooks off for this selective setup. |
+| Caveman | Use the reviewed [Caveman source](https://github.com/JuliusBrussee/caveman), choosing a skill-only install. Verify the skill is discoverable for brief routine updates. |
+| Python guide builder | Use a supported installed Python or the [official Windows installer](https://www.python.org/downloads/windows/). Put the Markdown dependency in an approved local environment and run the supplied builder. The browser, Playwright and token tools are all independent from the guide renderer. |
+| Private Git | Check Git and [GitHub CLI authentication](https://docs.github.com/en/github-cli/github-cli/authenticating-with-github-cli). Verify owner, privacy and exact push URL before the first push. Preserve other staging, review what is included, and compare the pushed commit to the local commit. |
+
+Chrome used interactively through the extension and Playwright used for repeatable tests are distinct. Keep optional token tools selective, with no global proxy, traffic routing, blanket command rewriting or automatic hook changes. Additional MCPs, access credentials, remote connections, office add-ins and scheduled jobs depend on what the recipient asks for.

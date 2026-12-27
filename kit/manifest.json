@@ -1,0 +1,27 @@
+{
+  "version": "2026.12.27.1",
+  "entry": "../SETUP.md",
+  "hash": "SHA-256",
+  "files": {
+    "TOOLS.md": "f99a29780c695b8554c7076a6b17fed8cdbeb4c6e827055b4a8295d8c53038b9",
+    "reference/Claude-starter.md": "93970342e346563eab88accc12ae71bc88ee29e5ea9b0d797cd506bc1905b61c",
+    "reference/Codex-starter.md": "804b33cbca6a22b41548c864077c0d0a11106173313869516fdf71f3796dbd19",
+    "reference/environment-profile.json": "a47f30efb6f7deaa4bc0ca0a483540a836fd993670f6c179ce477b9154dc71ec",
+    "task-directory/CODEX-ENVIRONMENT-REVIEW.md": "3c466c73ef111649bb72edca026202db4e3b5870085958b87aa61b3f392180f5",
+    "task-directory/INDEX.md": "80be4341c2c4082922df04676b10d0fbb9a6ffff7538f3274033506c2ee5edc4",
+    "task-directory/OPTIONAL-REFERENCES.md": "5f38eb69de3007dffc594560fae702c3c2565b8487a71e3dbb9b9707199ff3fd",
+    "task-directory/PROJECTS.md": "d3d0c3576f4a7b97fb6d7a66b240214065dd4c9d4b194ca34d5b02fa8d2c1ee9",
+    "task-directory/REVIEW-LOG.md": "f223b73990a8b06af5113cb8bcd2d00526bdfe9cd6134eebf188d6342d8f95f6",
+    "task-directory/SEARCH-NOTES.md": "70e233f28139d6e7167ab82b66022bafd5ff207c97dcbe8893d685fbf91b68cd",
+    "task-directory/SERVER-OPERATIONS.md": "5267e20e3e2223574de0aa859f66698e4987d994fb8989c63c6ab85b7d034563",
+    "task-directory/TASK-CATALOG.md": "c13d49885fafe2897b9a56e126b700eba86623d4a624b182c4e3593b040dc216",
+    "task-directory/TASK-DOCUMENT-MAP.md": "c222578436788329ac441ec746d3c9344486f57c6237df41a17e2d143ba1ff9c",
+    "task-directory/TOKEN_TOOLS.md": "12ebc98893b09ac9442627c19e65448270631558b06ebb8d51db6be1b92cf482",
+    "task-directory/WORKING-METHOD.md": "5cd3499ccdb5439013fc3faa19c1520ae7d4fda95d42ebabc376306231d7df61",
+    "task-directory/app-task-links.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "task-directory/build_guide.py": "fb99dd227e0bbca04d545db1474d43efc9d2a105883e387124b003e7c9ec1d15",
+    "task-directory/inventory_tasks.py": "8305abbcb14b1f43fa0aea5645ad9a1248b112b9332dfd50c0565cdab6db464c",
+    "task-directory/task-document-map.json": "45928edf8c4cb00069216a7ff458840ea77d514ba225fc592b8773b29e84ad5c",
+    "task-directory/workflow-overrides.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  }
+}

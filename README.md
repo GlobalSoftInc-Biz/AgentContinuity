@@ -1,107 +1,96 @@
 # AgentContinuity
 
-**AgentContinuity gives Codex a way to remember how you work, organize projects across conversations, and pick up where you left off.** It sets up a searchable task guide and teaches Codex to record decisions, corrections, and results while you work.
+**Keep your work moving across Codex and Claude Code.** AgentContinuity sets up a searchable guide to your projects and teaches your assistant to save decisions, evidence and next steps while you work. A fresh chat can pick up where the last one stopped, even when you switch assistants.
 
-For example, you can open a new chat and ask, “Did we ever approve running that export every night?” Codex can find the project record, explain why you considered it, and tell you whether you approved it, what passed locally, and what still needs checking.
+Start with an empty folder or bring your existing projects. Your assistant builds missing indexes and handoffs for you.
 
-**You can start from scratch.** Codex builds the guide and can create missing project indexes, handoffs, and instructions. If you already have projects and documentation, Codex works with what you have and adds what’s missing.
+**[Download the repository ZIP](https://github.com/GlobalSoftInc-Biz/AgentContinuity/archive/refs/heads/main.zip)** · [Illustrated PDF](docs/AgentContinuity.pdf) · [Read the guide on GitHub](docs/GUIDE.md)
 
-[Read Robert Amaio’s original article with screenshots on Global Soft Inc](https://globalsoftinc.biz/how-i-set-up-codex-so-the-next-chat-can-pick-up-the-work/)
+## 1. Download and extract
 
-**[Start the Windows setup](#how-to-install-on-windows)** · [Ready for the first prompt?](#first-prompt) · [Finished setup? Open the second prompt](#second-prompt)
+You need Codex or Claude Code on your Windows computer. The assistant checks for Python and its Markdown package and asks if anything is missing.
 
-## How to install on Windows
+On Windows, click **Download the repository ZIP** above or choose **Code → Download ZIP**. In File Explorer, right-click the ZIP and choose **Extract All**.
 
-**Use two Codex chats.** The first sets up your computer. The second confirms the setup works in a new chat and helps organize any existing work. Codex downloads the kit for you. You don’t need to clone this repository, download a ZIP yourself, or create configuration files by hand.
+Open the extracted folder named `AgentContinuity-main`. You have the right folder when you see **SETUP.md**, **README.md** and **kit** together. No Git command or second download is needed.
 
-### Chat 1 — Set up your computer
+## 2. Open that folder in your app
 
-1. **Open Codex.** Install or update the [ChatGPT desktop app](https://learn.chatgpt.com/docs/app) on Windows, sign in, and choose **Codex**.
-2. **Check permissions.** Go to **Settings → General → Permissions**. Codex needs permission to save your personal guide outside the project folder. Use folder-specific approval when available. Choose **Full access** only if you want to allow broader access during setup.
-3. **Connect Chrome.** Go to **Settings → Computer use → Google Chrome**. If the extension is installed, make sure Chrome is enabled. Otherwise, choose **Install** and add the [ChatGPT extension](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg) to the Chrome profile you use.
-4. **Choose a folder.** Select **Create project → Source folders → Add folder**. Use an existing folder or create an empty one called `Codex Setup`. Confirm the name, select **Create project**, and trust the folder you chose.
-5. **Start a chat** under that project. Check that the message box shows **This computer** and the correct project.
-6. **Send the first prompt.** Click the copy icon in the upper-right corner of the box below. In your Codex chat, press **Ctrl+V**, then **Enter**.
-
-#### First prompt
-
-```text
-Set up my Codex environment in this Windows desktop chat. Follow
-https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt to download
-and verify the setup ZIP, then follow SETUP.md. Use the supplied AGENTS.md
-reference to merge applicable missing guidance into my instructions. Preserve
-my existing files, settings, and chats. Check the guide and tools, ask me when
-you need a sign-in or approval, and leave a setup handoff.
-```
-
-Respond to any sign-in or approval requests, then wait for Codex to finish and tell you what it set up. If Codex asks you to restart the app, do that before continuing.
-
-### Chat 2 — Verify the setup and bring in existing work
-
-Open a **new chat in the same project**. This lets you check that Codex can find your instructions without relying on the first conversation. Use the copy icon again, then paste and send the prompt in that new chat.
-
-#### Second prompt
-
-```text
-Read the setup handoff and confirm you loaded my new Codex instructions. Open
-the task guide and verify its links. Find my existing projects and useful
-chats, and add them to the appropriate workflows without moving folders or
-copying history. Mark title-only discoveries as unreviewed and use project
-files for current status. If I’m on a clean machine, verify the starter guide
-and leave it ready for my first project.
-```
-
-### How to know you’re ready
-
-Codex should show you where to open your task guide and search page. If you need help finding them, ask in the second chat, “Where is my task guide? Give me the links to open it and search it.”
-
-| If you’re starting with… | What to expect |
+| App | What to do |
 | --- | --- |
-| A clean computer or an empty folder | A starter guide with your working method, tools, and a place for projects. Codex can build the records for your first project when you start it. |
-| Existing projects and chats | A guide organized by the work you do, with links to relevant projects and chats. Items found by title alone are marked for review. Your folders stay where they are. |
+| **Codex** | Choose **Create project → Add folder**, select the extracted folder and start a chat on **This computer**. |
+| **Claude Code** | Open the extracted folder in Claude Code. Or right-click inside it, choose **Open in Terminal**, type `claude` and press Enter. |
 
-## What AgentContinuity does as you work
+**Using both?** Set up one app first. Once it works, open the same extracted folder in the other app and use [Connect a second app](#connect-a-second-app).
 
-- **Finds the right information.** Each new chat reads your standing instructions in `AGENTS.md`. The task guide routes Codex by workflow to the relevant project records, even when the work spans many chats.
-- **Captures decisions during discussion.** Codex saves useful findings and corrections as they emerge. It distinguishes proposed, approved, rejected, and superseded ideas and records why a decision changed.
-- **Keeps evidence with the project.** Codex maintains the current status, next step, checks, and instructions for repeating or recovering the work. It distinguishes estimates from measurements and local results from live verification.
-- **Reuses proven solutions.** Recurring fixes can become skills. Project-specific instructions stay with their projects. Shared tools and connections are documented once, with credentials kept out of the notes.
-- **Uses tools selectively.** You can add Playwright for repeatable browser checks, RTK and Headroom for large command outputs, Ponytail for focused code changes, and Caveman for shorter updates.
+## 3. Paste one setup prompt
 
-## Files and examples
+Choose the box for your app. Use the copy button on GitHub, paste the text into your chat and send it. Wait for the setup handoff.
 
-- [Annotated file reference](https://globalsoftinc.biz/codex-setup-downloads/reference/agents-reference.html) — see what each instruction does and when Codex uses it.
-- [Windows setup kit](https://globalsoftinc.biz/codex-setup-downloads/codex-setup-kit-2026.12.13.1.zip) and [download instructions](https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt) — inspect the files the first prompt uses. They’re hosted by Global Soft Inc.
-- [Sample project](example/) and [project template](templates/INDEX.md) — optional examples of the records Codex can create for you.
-
-<details>
-<summary>Optional checksum for a manual download</summary>
-
-Run this from the folder containing the downloaded ZIP.
-
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\codex-setup-kit-2026.12.13.1.zip
-```
-
-Expected SHA-256 for version `2026.12.13.1`
+### Codex
 
 ```text
-9b103dfaa33da48778bd291e29b45593832501fb8943367a26cc1bc8b3d6d735
+Set up AgentContinuity for Codex on this computer.
+Read SETUP.md in this extracted folder and follow the Codex steps.
+Use the included kit. Keep my existing settings and project files.
+Create anything missing, then tell me where to find my guide
+and the setup handoff.
 ```
 
-Stop if the value differs. The digest checks the download. A working setup still needs a fresh-chat test on your machine.
+### Claude Code
 
-</details>
+```text
+Set up AgentContinuity for Claude Code on this computer.
+Read SETUP.md in this extracted folder and follow the Claude Code steps.
+Use the included kit. Reuse my task guide if I have one.
+Otherwise build it for me. Preserve my existing instructions.
+Tell me where to find my guide and the setup handoff.
+```
+
+### Connect a second app
+
+Use this only when your first app already has a guide.
+
+```text
+Connect this app to the AgentContinuity guide I already use.
+Read SETUP.md in this extracted folder and follow the shared setup.
+Find my existing guide and use it in place. Preserve both apps'
+settings and instructions. Show me the guide and the handoff.
+```
+
+## 4. Start a new chat
+
+Stay in the same folder. Start a **fresh chat** in the app you just set up and send this prompt. It works in either app.
+
+```text
+Read my AgentContinuity setup handoff. Show me which instructions
+loaded and where to open the task guide and search page.
+Check the guide links. If I have existing work, help me add the
+projects I choose. Ask before reading chat history. If I am starting
+fresh, show me how to begin my first project.
+```
+
+**You’re ready** when the new chat finds your personal guide, opens the index and shows you where to search. A new guide can have zero projects. Open a real project and say, “Add this project to my guide and create any missing records.”
+
+If setup stalls, check that you opened the folder containing `SETUP.md`. Ask the assistant to read its handoff and continue from the first unfinished step.
+
+## What keeps working after setup
+
+- **One guide across projects.** Find a workflow by subject, even when it spans several conversations.
+- **Decisions with reasons.** See what was proposed, approved, rejected or replaced. Keep a proposal separate from permission to act.
+- **Evidence and recovery.** Check what passed locally, what was verified live and how to repeat or recover the work.
+- **Reusable methods.** Capture recurring fixes and select optional tools when they help. Keep personal records and credentials private.
 
 ## Try it in two chats
 
-<details>
-<summary>Optional example after setup</summary>
+Ask one chat to record a proposed delivery time for the [fictional garden club report](example/). In a fresh chat, ask whether delivery was approved. The CSV format was approved. Scheduling is still pending.
 
-For a short demonstration, open a private copy of the [fictional garden club project](example/) in Codex. In one chat, ask Codex to record a proposed change to the delivery time. In a new chat, ask what was approved and whether the report can be scheduled. Codex should find the approved CSV format and explain that delivery still needs approval.
+## Learn more
 
-</details>
+[How it works](docs/GUIDE.md) · [Claude Code and shared setups](docs/CLAUDE-CODE.md) · [File reference](docs/FILES.md) · [Sample project index](templates/INDEX.md)
+
+[Robert Amaio’s original Global Soft article](https://globalsoftinc.biz/how-i-set-up-codex-so-the-next-chat-can-pick-up-the-work/) explains the original Codex method. For this GitHub edition, use the prompts above.
 
 ## Contribute
 
-[Report an issue](https://github.com/GlobalSoftInc-Biz/AgentContinuity/issues) or [read the contribution guide](CONTRIBUTING.md). Use fictional examples and keep your own project records, chat history, and credentials private.
+[Report an issue](https://github.com/GlobalSoftInc-Biz/AgentContinuity/issues) or [read the contribution guide](CONTRIBUTING.md). Use fictional examples and keep your own project records, chats and credentials private.
