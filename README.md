@@ -8,6 +8,8 @@ For example, you can open a new chat and ask, “Did we ever approve running tha
 
 [Read Robert Amaio’s original article with screenshots on Global Soft Inc](https://globalsoftinc.biz/how-i-set-up-codex-so-the-next-chat-can-pick-up-the-work/)
 
+**[Start the Windows setup](#how-to-install-on-windows)** · [Ready for the first prompt?](#first-prompt) · [Finished setup? Open the second prompt](#second-prompt)
+
 ## How to install on Windows
 
 **Use two Codex chats.** The first sets up your computer. The second confirms the setup works in a new chat and helps organize any existing work. Codex downloads the kit for you. You don’t need to clone this repository, download a ZIP yourself, or create configuration files by hand.
@@ -19,7 +21,9 @@ For example, you can open a new chat and ask, “Did we ever approve running tha
 3. **Connect Chrome.** Go to **Settings → Computer use → Google Chrome**. If the extension is installed, make sure Chrome is enabled. Otherwise, choose **Install** and add the [ChatGPT extension](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg) to the Chrome profile you use.
 4. **Choose a folder.** Select **Create project → Source folders → Add folder**. Use an existing folder or create an empty one called `Codex Setup`. Confirm the name, select **Create project**, and trust the folder you chose.
 5. **Start a chat** under that project. Check that the message box shows **This computer** and the correct project.
-6. **Copy the entire prompt below** into that chat and send it.
+6. **Send the first prompt.** Click the copy icon in the upper-right corner of the box below. In your Codex chat, press **Ctrl+V**, then **Enter**.
+
+#### First prompt
 
 ```text
 Set up my Codex environment in this Windows desktop chat. Follow
@@ -34,7 +38,9 @@ Respond to any sign-in or approval requests, then wait for Codex to finish and t
 
 ### Chat 2 — Verify the setup and bring in existing work
 
-Open a **new chat in the same project**. This lets you check that Codex can find your instructions without relying on the first conversation. Copy and send this second prompt.
+Open a **new chat in the same project**. This lets you check that Codex can find your instructions without relying on the first conversation. Use the copy icon again, then paste and send the prompt in that new chat.
+
+#### Second prompt
 
 ```text
 Read the setup handoff and confirm you loaded my new Codex instructions. Open
@@ -47,7 +53,7 @@ and leave it ready for my first project.
 
 ### How to know you’re ready
 
-Codex should show you where to open your task guide and search page. Ask it to show you what it found.
+Codex should show you where to open your task guide and search page. If you need help finding them, ask in the second chat, “Where is my task guide? Give me the links to open it and search it.”
 
 | If you’re starting with… | What to expect |
 | --- | --- |
@@ -89,7 +95,12 @@ Stop if the value differs. The digest checks the download. A working setup still
 
 ## Try it in two chats
 
+<details>
+<summary>Optional example after setup</summary>
+
 For a short demonstration, open a private copy of the [fictional garden club project](example/) in Codex. In one chat, ask Codex to record a proposed change to the delivery time. In a new chat, ask what was approved and whether the report can be scheduled. Codex should find the approved CSV format and explain that delivery still needs approval.
+
+</details>
 
 ## Contribute
 
