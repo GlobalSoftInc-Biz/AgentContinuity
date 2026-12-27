@@ -1,89 +1,75 @@
 # AgentContinuity
 
-**Set up Codex once so a fresh chat can pick up work across your projects.** AgentContinuity gives Codex standing instructions for how you work, a searchable guide to your projects and a way to keep decisions, evidence and next steps current as you work.
+**AgentContinuity gives Codex a way to remember how you work, organize projects across conversations, and pick up where you left off.** It sets up a searchable task guide and teaches Codex to record decisions, corrections, and results while you work.
 
-Suppose one chat checks an export, another discusses running it nightly, and a third picks up the work a week later. That third chat can tell you the export passed locally, why a nightly run was proposed, who still needs to approve it and what remains to be checked. You can ask what happened without hunting through old conversations.
+For example, you can open a new chat and ask, “Did we ever approve running that export every night?” Codex can find the project record, explain why you considered it, and tell you whether you approved it, what passed locally, and what still needs checking.
 
-**You can start with an empty folder.** Codex builds the guide and creates project indexes as needed. If you already have projects, instructions or documentation, Codex works with what’s there. You don’t need to write configuration files, clone this repository or install Git to get started.
+**You can start from scratch.** Codex builds the guide and can create missing project indexes, handoffs, and instructions. If you already have projects and documentation, Codex works with what you have and adds what’s missing.
 
-[Read Robert Amaio’s full illustrated article on Global Soft Inc](https://globalsoftinc.biz/how-i-set-up-codex-so-the-next-chat-can-pick-up-the-work/) · [Explore the annotated files](https://globalsoftinc.biz/codex-setup-downloads/reference/agents-reference.html)
+[Read Robert Amaio’s original article with screenshots on Global Soft Inc](https://globalsoftinc.biz/how-i-set-up-codex-so-the-next-chat-can-pick-up-the-work/)
 
-## Install on Windows
+## How to install on Windows
 
-Use two chats on the computer you want to set up. The first builds your environment. The second checks what a new chat can find and connects your existing work.
+**Use two Codex chats.** The first sets up your computer. The second confirms the setup works in a new chat and helps organize any existing work. Codex downloads the kit for you. You don’t need to clone this repository, download a ZIP yourself, or create configuration files by hand.
 
-### 1. Open Codex
+### Chat 1 — Set up your computer
 
-Install or update the [ChatGPT desktop app](https://learn.chatgpt.com/docs/app), sign in and open **Codex**.
-
-### 2. Check permissions
-
-Open **Settings → General → Permissions**. Codex needs permission to save your personal guide outside the project folder. Approve that folder when available. Choose **Full access** only if you want to grant broader access for setup.
-
-### 3. Connect Chrome
-
-Open **Settings → Computer use → Google Chrome**. If the browser extension is installed, check that Chrome is enabled. Otherwise choose **Install** or add the [official ChatGPT extension](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg) to the Chrome profile you use.
-
-### 4. Choose a folder
-
-Select **Create project → Source folders → Add folder**. Choose an existing folder or create an empty one called `Codex Setup`. Confirm the folder and project name, select **Create project**, and trust the folder you chose.
-
-### 5. Start the setup chat
-
-Open a new chat under that project. Check that the composer shows **This computer**, the correct project and the permissions you chose.
-
-### 6. Copy this into the first chat
+1. **Open Codex.** Install or update the [ChatGPT desktop app](https://learn.chatgpt.com/docs/app) on Windows, sign in, and choose **Codex**.
+2. **Check permissions.** Go to **Settings → General → Permissions**. Codex needs permission to save your personal guide outside the project folder. Use folder-specific approval when available. Choose **Full access** only if you want to allow broader access during setup.
+3. **Connect Chrome.** Go to **Settings → Computer use → Google Chrome**. If the extension is installed, make sure Chrome is enabled. Otherwise, choose **Install** and add the [ChatGPT extension](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg) to the Chrome profile you use.
+4. **Choose a folder.** Select **Create project → Source folders → Add folder**. Use an existing folder or create an empty one called `Codex Setup`. Confirm the name, select **Create project**, and trust the folder you chose.
+5. **Start a chat** under that project. Check that the message box shows **This computer** and the correct project.
+6. **Copy the entire prompt below** into that chat and send it.
 
 ```text
-Set up my Codex environment on this Windows desktop.
-Use https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt
-to download and verify the kit, then read and follow SETUP.md.
-
-Build my personal task guide, including its index and search page.
-Use the AGENTS.md reference to add missing instructions. Keep my
-existing files, settings, chats and rules. Ask about any conflicts.
-Check the tools and ask me about optional installations, sign-ins
-or approvals. Leave a handoff with the guide location, what you
-completed and anything still pending.
+Set up my Codex environment in this Windows desktop chat. Follow
+https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt to download
+and verify the setup ZIP, then follow SETUP.md. Use the supplied AGENTS.md
+reference to merge applicable missing guidance into my instructions. Preserve
+my existing files, settings, and chats. Check the guide and tools, ask me when
+you need a sign-in or approval, and leave a setup handoff.
 ```
 
-Codex downloads the kit for you. Wait for the handoff. Restart the app if prompted.
+Respond to any sign-in or approval requests, then wait for Codex to finish and tell you what it set up. If Codex asks you to restart the app, do that before continuing.
 
-### Open a fresh chat in the same project
+### Chat 2 — Verify the setup and bring in existing work
 
-Copy this into the **new** chat so it can check that the instructions loaded.
+Open a **new chat in the same project**. This lets you check that Codex can find your instructions without relying on the first conversation. Copy and send this second prompt.
 
 ```text
-Read the setup handoff and confirm which instructions loaded.
-Open my task guide and check its links and search page.
-
-If I have existing work, use my project files and authorized chat
-history to organize it by workflow. Create missing project indexes
-and handoffs where needed. Reuse existing documentation. Keep my
-folders in place and leave chat histories where they are. Mark
-anything identified only by a chat title as unreviewed.
-
-If this is a clean machine, show me the starter guide and how
-you will add my first project when I begin work.
+Read the setup handoff and confirm you loaded my new Codex instructions. Open
+the task guide and verify its links. Find my existing projects and useful
+chats, and add them to the appropriate workflows without moving folders or
+copying history. Mark title-only discoveries as unreviewed and use project
+files for current status. If I’m on a clean machine, verify the starter guide
+and leave it ready for my first project.
 ```
 
-**What you should see** — Codex gives you the location of your personal guide, including `INDEX.html` and `SEARCH.html`. On a clean machine, the guide already explains the working method and tools. Your list of projects can be empty. On an established machine, ask which project records it found, which it created and what still needs review.
+### How to know you’re ready
 
-## What changes in everyday work
+Codex should show you where to open your task guide and search page. Ask it to show you what it found.
 
-- **Find work by subject.** A workflow can span many chats, and one chat can cover several projects. The guide leads Codex to the relevant project records and the specific sections it needs.
-- **Save decisions during discussion.** Codex records findings, corrections and trade-offs as they emerge. It tracks proposals, approvals, rejections and later changes separately.
-- **Resume from evidence.** Project handoffs say what passed, where it was checked, what remains open and how to continue. Runbooks preserve repeatable steps and recovery instructions.
-- **Reuse what works.** Codex can save a recurring solution as a skill and document shared tools once. Credentials stay out of project notes. Private Git checkpoints can preserve the work when you authorize them.
-- **Choose tools as needed.** The guide covers Chrome for interactive browsing, Playwright for repeatable browser checks, RTK and Headroom for large outputs, and Ponytail and Caveman for focused coding and brief updates.
+| If you’re starting with… | What to expect |
+| --- | --- |
+| A clean computer or an empty folder | A starter guide with your working method, tools, and a place for projects. Codex can build the records for your first project when you start it. |
+| Existing projects and chats | A guide organized by the work you do, with links to relevant projects and chats. Items found by title alone are marked for review. Your folders stay where they are. |
 
-## Inspect the setup files
+## What AgentContinuity does as you work
 
-The setup prompt retrieves the Windows kit from Global Soft Inc. The GitHub **Code → Download ZIP** option downloads the repository examples and documentation. For the installer files, use the links below.
+- **Finds the right information.** Each new chat reads your standing instructions in `AGENTS.md`. The task guide routes Codex by workflow to the relevant project records, even when the work spans many chats.
+- **Captures decisions during discussion.** Codex saves useful findings and corrections as they emerge. It distinguishes proposed, approved, rejected, and superseded ideas and records why a decision changed.
+- **Keeps evidence with the project.** Codex maintains the current status, next step, checks, and instructions for repeating or recovering the work. It distinguishes estimates from measurements and local results from live verification.
+- **Reuses proven solutions.** Recurring fixes can become skills. Project-specific instructions stay with their projects. Shared tools and connections are documented once, with credentials kept out of the notes.
+- **Uses tools selectively.** You can add Playwright for repeatable browser checks, RTK and Headroom for large command outputs, Ponytail for focused code changes, and Caveman for shorter updates.
 
-[Download the Windows kit](https://globalsoftinc.biz/codex-setup-downloads/codex-setup-kit-2026.12.13.1.zip) · [Read the download instructions](https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt) · [Inspect the optional project template](templates/INDEX.md)
+## Files and examples
 
-### Optional download verification in PowerShell
+- [Annotated file reference](https://globalsoftinc.biz/codex-setup-downloads/reference/agents-reference.html) — see what each instruction does and when Codex uses it.
+- [Windows setup kit](https://globalsoftinc.biz/codex-setup-downloads/codex-setup-kit-2026.12.13.1.zip) and [download instructions](https://globalsoftinc.biz/codex-setup-downloads/codex-startup.txt) — inspect the files the first prompt uses. They’re hosted by Global Soft Inc.
+- [Sample project](example/) and [project template](templates/INDEX.md) — optional examples of the records Codex can create for you.
+
+<details>
+<summary>Optional checksum for a manual download</summary>
 
 Run this from the folder containing the downloaded ZIP.
 
@@ -99,21 +85,12 @@ Expected SHA-256 for version `2026.12.13.1`
 
 Stop if the value differs. The digest checks the download. A working setup still needs a fresh-chat test on your machine.
 
+</details>
+
 ## Try it in two chats
 
-This optional example uses fictional data. This exercise needs no installation or access to chat history.
-
-1. Copy the [sample project](example/) into a scratch folder. Open that folder in Codex.
-2. In the first chat, ask the following.
-
-   > Read INDEX.md and the linked records. Record a proposal to change the report time to 8 AM. Keep the existing delivery decision and leave the schedule alone.
-
-3. Start a fresh chat in that folder and ask the following.
-
-   > Start at INDEX.md. What was tested? What did we approve? Can you schedule delivery now? What should happen next? Cite the records and make no changes.
-
-The second chat should find the local test, distinguish the approved format from the proposed schedule, and flag the missing review. No job should run.
+For a short demonstration, open a private copy of the [fictional garden club project](example/) in Codex. In one chat, ask Codex to record a proposed change to the delivery time. In a new chat, ask what was approved and whether the report can be scheduled. Codex should find the approved CSV format and explain that delivery still needs approval.
 
 ## Contribute
 
-Try the exercise and [open an issue](https://github.com/GlobalSoftInc-Biz/AgentContinuity/issues) if the next chat misses a decision or loses track of evidence. Include a small fictional example. See the [contribution guide](CONTRIBUTING.md) for other ways to help.
+[Report an issue](https://github.com/GlobalSoftInc-Biz/AgentContinuity/issues) or [read the contribution guide](CONTRIBUTING.md). Use fictional examples and keep your own project records, chat history, and credentials private.
