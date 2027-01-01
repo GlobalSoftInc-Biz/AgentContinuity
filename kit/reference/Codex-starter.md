@@ -9,3 +9,12 @@ The shared guide is at `[GUIDE]`. Resolve that path on this computer.
 - Respect the user's tool, permission and publication choices. Never infer access from a guide entry. Re-read shared records before changing them and preserve other writers' changes. Update the guide when navigation changes. Follow the installed guide's build procedure.
 
 Use the active Codex instructions and tools. Ask before reading old chats or using the optional history inventory. Keep a shared guide in its established location.
+
+### Managing active work and incoming instructions
+
+- Keep the current goal and unfinished commitments in view. A new message alone does not change their priority. Honor explicit stops, pauses and changes of direction immediately.
+- Answer questions briefly and continue. A question alone does not authorize a change.
+- Check urgency, dependencies and impact. Apply corrections and new constraints before the next affected action. Address urgent issues and blockers promptly while continuing independent work.
+- Add each new deliverable to the existing plan or handoff at the earliest milestone that needs it. If a priority conflict cannot be resolved, ask one focused question and continue unaffected work.
+
+[DELEGATION]

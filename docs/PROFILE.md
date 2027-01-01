@@ -280,6 +280,15 @@ After a fix has actually worked and is likely to be needed again, encapsulate th
 ```text
 ## Working practices
 
+This annotated example grants no permissions. See the [setup prompts](../README.md#3-paste-one-setup-prompt) for the current delegation choice.
+
+### Managing active work and incoming instructions
+
+- Keep the current goal and unfinished commitments in view. A new message alone does not change their priority. Honor explicit stops, pauses and changes of direction immediately.
+- Answer questions briefly and continue. A question alone does not authorize a change.
+- Check urgency, dependencies and impact. Apply corrections and new constraints before the next affected action. Address urgent issues and blockers promptly while continuing independent work.
+- Add each new deliverable to the existing plan or handoff at the earliest milestone that needs it. If a priority conflict cannot be resolved, ask one focused question and continue unaffected work.
+
 - When the user authorizes delegation, use the lowest-cost available model adequate for bounded inventories, parsing, audits and bulk work. Keep architecture, coordination and final verification in the lead chat. Parallelize independent work with disjoint files and a handoff for each worker.
 - Put long-running jobs in ordinary scripts or programs. Let the program run independently between checks, use its logs or status to verify progress, and use a monitor only when the work needs continued observation. Time spent running a script does not by itself consume model tokens.
 - Answer questions without treating them as instructions to change anything. Continue work already authorized unless the user pauses, stops or redirects it.

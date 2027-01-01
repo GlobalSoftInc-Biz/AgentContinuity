@@ -7,6 +7,8 @@ State the goal in one sentence. Keep this record in the project and link to long
 - Last updated with time zone
 - What works and where it was tested
 - What remains blocked or unverified
+- Current step, next check and where to resume
+- Added tasks in priority order, owner, dependencies, due milestone and verification
 - Next action and any approval it requires
 
 ## Evidence

@@ -59,6 +59,8 @@ Check that the composer shows **This computer** and your extracted project folde
 
 ### 6. Send this prompt
 
+**Before sending**, review the last sentence of the setup prompt. It allows this app to delegate independent work without asking each time. Remove that sentence to keep your current permissions. Each app needs its own authorization. To update an existing installation, use the latest ZIP and repeat the appropriate setup prompt with your existing guide.
+
 Copy the entire box into Codex and press Enter. The assistant uses the files already on your computer.
 
 ```text
@@ -67,11 +69,15 @@ Read SETUP.md in this extracted folder and follow the Codex steps.
 Use the included kit. Keep my existing settings and project files.
 Create anything missing, then tell me where to find my guide
 and the setup handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 Wait for the handoff and continue to [Your next chat](#your-next-chat).
 
 ## Claude Code setup
+
+The last sentence allows ongoing delegation in Claude Code. Remove it to keep current permissions.
 
 Open the extracted folder in Claude Code. In a Windows terminal opened in that folder, you can start it with `claude`. Sign in if asked. You do not need Codex. Use this prompt when setting up your first assistant.
 
@@ -81,11 +87,15 @@ Read SETUP.md in this extracted folder and follow the Claude Code steps.
 Use the included kit. Reuse my task guide if I have one.
 Otherwise build it for me. Preserve my existing instructions.
 Tell me where to find my guide and the setup handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 Wait for the handoff and go to [Your next chat](#your-next-chat). The [Claude Code guide](CLAUDE-CODE.md) explains file locations and how to check what loaded.
 
 ## Use both
+
+The last sentence allows ongoing delegation in the second app only. Remove it to keep current permissions.
 
 Complete one app’s setup first. Then open the same downloaded folder with the other app. Send this instead of its first-install prompt.
 
@@ -94,6 +104,8 @@ Connect this app to the AgentContinuity guide I already use.
 Read SETUP.md in this extracted folder and follow the shared setup.
 Find my existing guide and use it in place. Preserve both apps'
 settings and instructions. Show me the guide and the handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 The second app should use the original guide path. Each keeps its own login, tools and personal instructions. The project records and decisions stay in one place. When both apps work on a project, have each read the latest handoff before writing and avoid simultaneous edits to the same record.
@@ -108,11 +120,21 @@ loaded and where to open the task guide and search page.
 Check the guide links. If I have existing work, help me add the
 projects I choose. Ask before reading chat history. If I am starting
 fresh, show me how to begin my first project.
+Confirm how you handle new requests during a task and whether
+I authorized delegation for this app.
 ```
 
 You should get links to the personal guide and search page. On a clean desktop the starter guide already covers the working method, available tools and project map. An empty project list is normal. When you open your first real project, ask the assistant to add it and create any missing records. Keep private work outside the downloaded folder.
 
 For an established desktop, choose the projects to connect. A chat title alone is an unreviewed lead. Ask your assistant to consult the project records for current status. It should preserve your existing files, folder names and conversations.
+
+## Adding work during a task
+
+A follow-up reaches the assistant according to your app settings. You can leave Codex on Steer. The assistant answers questions and continues the current task. It handles urgent corrections before the next affected step. An explicit stop or change of direction takes effect immediately.
+
+For example, while a report is being built, ask for installation notes by delivery. The lead keeps building the report and records the notes in the handoff. With permission and available workers, it can assign the notes separately. Otherwise it writes them before delivery. The lead verifies both results and records any blockers. A fresh chat checks the same handoff to resume.
+
+To check your setup, ask how the assistant would handle that example without starting any work. It should identify the current goal, the owner of the notes and when they must be ready.
 
 ## How it works
 

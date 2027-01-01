@@ -27,6 +27,8 @@ Open the extracted folder named `AgentContinuity-main`. You have the right folde
 
 Choose the box for your app. Use the copy button on GitHub, paste the text into your chat and send it. Wait for the setup handoff.
 
+**Before sending**, review the last sentence of the setup prompt. It allows this app to delegate independent work without asking each time. Remove that sentence to keep your current permissions. Each app needs its own authorization. To update an existing installation, use the latest ZIP and repeat the appropriate setup prompt with your existing guide.
+
 ### Codex
 
 ```text
@@ -35,6 +37,8 @@ Read SETUP.md in this extracted folder and follow the Codex steps.
 Use the included kit. Keep my existing settings and project files.
 Create anything missing, then tell me where to find my guide
 and the setup handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 ### Claude Code
@@ -45,6 +49,8 @@ Read SETUP.md in this extracted folder and follow the Claude Code steps.
 Use the included kit. Reuse my task guide if I have one.
 Otherwise build it for me. Preserve my existing instructions.
 Tell me where to find my guide and the setup handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 ### Connect a second app
@@ -56,6 +62,8 @@ Connect this app to the AgentContinuity guide I already use.
 Read SETUP.md in this extracted folder and follow the shared setup.
 Find my existing guide and use it in place. Preserve both apps'
 settings and instructions. Show me the guide and the handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 ## 4. Start a new chat
@@ -68,6 +76,8 @@ loaded and where to open the task guide and search page.
 Check the guide links. If I have existing work, help me add the
 projects I choose. Ask before reading chat history. If I am starting
 fresh, show me how to begin my first project.
+Confirm how you handle new requests during a task and whether
+I authorized delegation for this app.
 ```
 
 **You’re ready** when the new chat finds your personal guide, opens the index and shows you where to search. A new guide can have zero projects. Open a real project and say, “Add this project to my guide and create any missing records.”
@@ -75,6 +85,8 @@ fresh, show me how to begin my first project.
 If setup stalls, check that you opened the folder containing `SETUP.md`. Ask the assistant to read its handoff and continue from the first unfinished step.
 
 ## What keeps working after setup
+
+- **Keep the goal in view.** Ask a question or add a deliverable while work continues. The assistant tracks who owns it, when it is needed and how to verify it. Explicit stops and changes of direction take effect immediately.
 
 - **One guide across projects.** Find a workflow by subject, even when it spans several conversations.
 - **Decisions with reasons.** See what was proposed, approved, rejected or replaced. Keep a proposal separate from permission to act.

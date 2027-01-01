@@ -37,6 +37,8 @@ The active personal instructions point to a private guide. Its [index](../kit/ta
 
 The [builder](../kit/task-directory/build_guide.py) renders the guide locally and indexes its Markdown pages. The [search notes](../kit/task-directory/SEARCH-NOTES.md) describe the output. Edit the private Markdown to maintain the guide. The generated index and search files are local tools, never the source of your instructions.
 
+The [independent work rules](../kit/reference/Independent-work.md) apply only with this user's permission in the selected app. Both starters include priority rules. The shared [working method](../kit/task-directory/WORKING-METHOD.md#active-work-and-commitments) tracks commitments without sharing permissions.
+
 The three starter data files contain no personal records. [Task data](../kit/task-directory/task-document-map.json) begins with an empty task list. [App links](../kit/task-directory/app-task-links.json) and [workflow overrides](../kit/task-directory/workflow-overrides.json) allow curated discovery on compatible Codex installations.
 
 The [optional Codex inventory](../kit/task-directory/inventory_tasks.py) reads local history to find document references. It can regenerate local catalogs. Leave it off unless the user approves that work, the schema matches and curated entries are protected. Claude Code does not need it. Neither setup requires exporting chat transcripts.

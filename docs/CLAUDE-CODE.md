@@ -12,6 +12,8 @@ You can use Claude Code alone or share the same project records with Codex. Use 
 
 ## Pick one first prompt
 
+**Before sending**, review the last sentence of the setup prompt. It allows this app to delegate independent work without asking each time. Remove that sentence to keep your current permissions. Each app needs its own authorization. To update an existing installation, use the latest ZIP and repeat the appropriate setup prompt with your existing guide.
+
 ### Claude Code is my first assistant
 
 Use this if you have no guide yet. Claude Code builds the starter guide and adds the pointer to your personal instructions. No Codex account is required.
@@ -22,6 +24,8 @@ Read SETUP.md in this extracted folder and follow the Claude Code steps.
 Use the included kit. Reuse my task guide if I have one.
 Otherwise build it for me. Preserve my existing instructions.
 Tell me where to find my guide and the setup handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 ### I already use AgentContinuity in Codex
@@ -33,6 +37,8 @@ Connect this app to the AgentContinuity guide I already use.
 Read SETUP.md in this extracted folder and follow the shared setup.
 Find my existing guide and use it in place. Preserve both apps'
 settings and instructions. Show me the guide and the handoff.
+I authorize the assistant to delegate independent work to subagents
+or separate chats when supported and beneficial, without asking each time.
 ```
 
 The assistant should report the same absolute guide path you already use. If it cannot find the guide, give it the location from the first app’s setup handoff. If there are two possible guides, choose the one you want to keep before continuing.
@@ -47,6 +53,8 @@ loaded and where to open the task guide and search page.
 Check the guide links. If I have existing work, help me add the
 projects I choose. Ask before reading chat history. If I am starting
 fresh, show me how to begin my first project.
+Confirm how you handle new requests during a task and whether
+I authorized delegation for this app.
 ```
 
 ## What Claude Code reads

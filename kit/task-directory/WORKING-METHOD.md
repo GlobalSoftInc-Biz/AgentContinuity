@@ -18,6 +18,14 @@ At each meaningful finding, proposed approach, user correction or decision, upda
 
 The lead consolidates delegated findings and records unresolved gaps. Before handoff, verify the index links and check that another chat could identify the latest decision and next step. Update the task guide when navigation or scope changes. Avoid transcripts and duplicate logs. Respect explicit requests to pause or make no changes. Routine answers with no reusable project knowledge need no new record.
 
+## Active work and commitments
+
+Use the existing plan or handoff. Keep the goal, current step and next check visible. For each accepted addition, record its priority, owner, dependencies, when it is needed and how to verify it. Keep proposals separate.
+
+Before switching work, save the exact resume point. On resuming, when a worker reports back and at each milestone, review outstanding commitments, check the evidence and choose the next action. Keep the original work moving while independent assignments run. If an assignment fails, the lead takes it back or reassigns it.
+
+Before declaring the goal complete, verify the original outcome and every accepted addition. Identify any remaining blocker and the next action. Assignment alone does not count as completion.
+
 ## Minimum durable record for substantial work
 
 Reuse existing documents and filenames. Do not generate a second competing INDEX or a new dated hierarchy on every turn. A small task can keep these sections in one file; larger projects can separate them.
